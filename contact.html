@@ -1,0 +1,63 @@
+<!DOCTYPE html><!--
+    Name: Rose Chenet
+    Date: December 11, 2026
+    Description: About the blog and reader feedback form (COP 3835 Final Project)
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX &amp; Spatial Design Blog | About &amp; Contact</title>
+    <link rel="stylesheet" href="https://googleapis.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>UX &amp; Spatial Design Blog</h1>
+        <p>User-Centered UX Evaluations, Accessibility Advice, and Spatial Design Inspiration</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li> <a href="index.html">Home </a> </li>
+            <li><a href="reviews.html"> UX Review</a></li>
+            <li>  <a href="spatial.html">Spatial Design</a></li>
+            <li> <a href="tools.html"> UX Tools</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <p><a href="index.html">&larr; Back to Home</a></p>
+        <h2>About &amp; Contact</h2>
+        <p> Welcome! This site was built for beginners, UX enthusiasts, and spatial experience designers looking to exchange practical ideas and create more accessible websites.</p>
+
+        <p><strong>Questions or post suggestions?</strong> Email directly at <a href="mailto:student@fiu.edu">student@fiu.edu</a> or leave feedback below:</p>
+
+        <form action="#" method="post">
+            <label for="fullname">Your Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic">
+                < option value="reviews">UX Evaluations &amp; Reviews</option>
+                <option value="spatial">Spatial Design</option>
+                < option value="accessibility">Web Accessibility</option>
+                <option value="tools">UX Tools</option>
+            </select>
+
+            <label for="message">Feedback or Question:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy;2026 RC | <a href="mailto:student@fiu.edu">Email Link</a> | <a href="index.html">Back to Home</a></p>
+    </footer>
+</body>
+</html>
